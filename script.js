@@ -33,13 +33,14 @@ function parseRecord(row) {
   const birthDate = d3.timeParse("%Y-%m-%d")(row.birth_date);
 
   return {
-    ...row,
-    recordNumber: +row.record_number,
+    recordNumber: Number(row.record_number),
     ageAtRecord: calculateAge(birthDate, date),
-    birthDate,
     date,
-    year: +row.year,
-    timeSeconds: +row.time_seconds
+    time: row.time,
+    timeSeconds: Number(row.time_seconds),
+    athlete: row.athlete,
+    countryCode: row.country_code,
+    location: row.location
   };
 }
 

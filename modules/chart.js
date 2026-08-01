@@ -589,11 +589,11 @@ function showTooltip(event, d) {
       <div class="tooltip-row">
         <span class="tooltip-label">Country</span>
         <span class="tooltip-country">
-          ${d.country_code}
+          ${d.countryCode}
           <img
             class="tooltip-flag"
-            src="${getFlagUrl(d.country_code)}"
-            alt="${d.country_code} flag"
+            src="${getFlagUrl(d.countryCode)}"
+            alt="${d.countryCode} flag"
           >
         </span>
       </div>
