@@ -6,21 +6,46 @@
 
   <title>Mile World Record Progression</title>
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/style.css">
 
   <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-  <script src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </head>
 
 <body>
   <main class="page">
-    <h1>Breaking the Mile</h1>
+    <header class="story-header">
+      <div class="story-heading">
+        <h1>Breaking the Mile World Record</h1>
 
-    <p class="subtitle">
-      Progression of the men's outdoor mile world record
-    </p>
+        <p class="subtitle">
+          Progression of the men's outdoor mile world record
+        </p>
+
+        <nav id="scene-controls" class="scene-controls" aria-label="Chart scenes"></nav>
+
+        <p class="exploration-instruction">
+          Use the buttons or arrow keys to change scenes. Tooltips unlock in Explore.
+        </p>
+      </div>
+
+      <section id="scene-message" class="scene-message" aria-live="polite">
+        <p id="scene-kicker" class="scene-kicker"></p>
+        <h2 id="scene-title"></h2>
+        <p id="scene-description"></p>
+      </section>
+    </header>
 
     <div id="chart"></div>
+
+    <p class="source-note">
+      Source:
+      <a
+        href="https://worldathletics.org/records/by-progression/1452?type=2"
+        target="_blank"
+        rel="noreferrer"
+      >World Athletics men's mile world-record progression</a>
+    </p>
   </main>
 
   <div id="tooltip" class="tooltip"></div>
