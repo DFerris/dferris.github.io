@@ -44,7 +44,7 @@ function parseRecord(row) {
 }
 
 /**
- * Reports a chart data-loading failure.
+ * Logs errors from loading or drawing the chart.
  *
  * @param {Error} error - Error raised while loading or drawing chart data.
  * @returns {void}
@@ -54,7 +54,7 @@ function handleDataError(error) {
 }
 
 /**
- * Draws the chart and connects scene changes to chart highlighting.
+ * Initializes the chart and scene controls.
  *
  * @param {Array<Object>} data - Parsed mile world-record observations.
  * @returns {void}
@@ -64,7 +64,7 @@ function initializeStory(data) {
   createSceneController(scenes, highlightScene);
 }
 
-const data = d3.csv(
+d3.csv(
   "data/mens_mile_world_record_progression.csv",
   parseRecord
 )

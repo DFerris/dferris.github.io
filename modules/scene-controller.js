@@ -1,7 +1,7 @@
 import { currentScene, setCurrentScene } from "./state.js";
 
 /**
- * Creates the scene navigation controls and message renderer.
+ * Builds the scene controls and updates the scene message.
  *
  * @param {Array<Object>} scenes - Ordered scene configuration objects.
  * @param {function(): void} onSceneChange - Runs when a scene is activated.

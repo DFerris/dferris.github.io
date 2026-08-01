@@ -23,7 +23,6 @@ const focusPointRadius = 8;
 const annotationWidth = 250;
 const annotationHeight = 72;
 
-
 const { width, height, margin } = dimensions;
 const innerWidth = width - margin.left - margin.right;
 const innerHeight = height - margin.top - margin.bottom;
@@ -92,7 +91,7 @@ function formatMileTime(totalSeconds) {
 }
 
 /**
- * Draws the complete mile world-record progression chart.
+ * Draws the mile-record chart.
  *
  * @param {Array<Object>} data - Parsed mile world-record observations.
  * @returns {function(): void} Function that highlights the active scene's records.
@@ -133,7 +132,7 @@ export function drawChart(data) {
 }
 
 /**
- * Draws the horizontal and vertical chart axes and their labels.
+ * Draws both axes and their labels.
  *
  * @param {d3.ScaleTime} xScale - Scale used for record dates.
  * @param {d3.ScaleLinear} yScale - Scale used for record times.
@@ -199,7 +198,7 @@ function drawFourMinuteLine(yScale) {
 }
 
 /**
- * Draws the world-record progression as a step-after line.
+ * Draws the record progression as a step-after line.
  *
  * @param {Array<Object>} data - Mile world-record observations.
  * @param {d3.ScaleTime} xScale - Scale used for record dates.
@@ -221,7 +220,7 @@ function drawRecordLine(data, xScale, yScale) {
 }
 
 /**
- * Creates a function that emphasizes records inside a scene's record range.
+ * Creates the scene highlighting function.
  *
  * @param {Array<Object>} data - Mile world-record observations.
  * @param {d3.ScaleTime} xScale - Scale used for record dates.
@@ -278,7 +277,7 @@ function createSceneHighlighter(data, xScale, yScale) {
 }
 
 /**
- * Draws an interactive point for every world-record observation.
+ * Draws one point for each record.
  *
  * @param {Array<Object>} data - Mile world-record observations.
  * @param {d3.ScaleTime} xScale - Scale used for record dates.
@@ -417,7 +416,7 @@ function chooseAnnotationPosition(annotation, segments, occupiedBoxes) {
 }
 
 /**
- * Creates the renderer for persistent scene annotations.
+ * Creates the scene annotation renderer.
  *
  * @param {Array<Object>} data - Mile world-record observations.
  * @param {d3.ScaleTime} xScale - Scale used for record dates.

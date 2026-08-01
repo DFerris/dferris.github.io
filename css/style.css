@@ -219,18 +219,6 @@ h1 {
   font-size: 13px;
 }
 
-.automatic-timing-line {
-  stroke: #555;
-  stroke-width: 2;
-  stroke-dasharray: 6 4;
-}
-
-.automatic-timing-label {
-  font-size: 12px;
-  font-weight: 600;
-  fill: #333;
-}
-
 .axis-label {
   font-size: 14px;
   font-weight: bold;
